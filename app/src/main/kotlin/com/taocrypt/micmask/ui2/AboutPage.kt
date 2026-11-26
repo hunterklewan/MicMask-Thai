@@ -70,10 +70,12 @@ import java.net.URL
 
 /** 关于页的所有外链集中在这里，改地址只动这一处。 */
 object AboutLinks {
-    const val HOME = "https://github.com/Taocrypt/MicMask"
-    const val RELEASES = "https://github.com/Taocrypt/MicMask/releases"
-    const val ISSUES = "https://github.com/Taocrypt/MicMask/issues"
-    /** 官网（暂定主仓库 GitHub Pages，尚未建站） */
+    const val HOME = "https://github.com/hunterklewan/MicMask-Thai"
+    const val RELEASES = "https://github.com/hunterklewan/MicMask-Thai/releases"
+    const val ISSUES = "https://github.com/hunterklewan/MicMask-Thai/issues"
+    /** Upstream project (credits and original releases). */
+    const val UPSTREAM = "https://github.com/Taocrypt/MicMask"
+    /** Official site is kept as an upstream reference; this fork has no separate site. */
     const val SITE = "https://micmask.taocrypt.com/"
     val RELEASE_TAG get() = "$RELEASES/tag/v${BuildConfig.VERSION_NAME}"
         const val MODEL_REPO = "https://cnb.build/taocrypt/MicMask"

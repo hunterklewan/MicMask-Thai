@@ -61,11 +61,12 @@ import java.io.File
 
 /**
  * 设置 → 其他 → 使用教程。
- * 内容来源优先级：filesDir 缓存（上次联网拿到的，且不早于本版本内置）→ assets/manual.md（构建时由 docs/manual.md 复制，见 app/build.gradle.kts copyManual）。
+ * Content priority: filesDir cache (last online copy, not older than the bundled one) → assets/manual.md
+ * (copied from docs/manual.th.md at build time; see copyManual in app/build.gradle.kts).
  * 打开页面时后台拉 GitHub main 分支最新手册（直连 → 镜像，复用 Updater），成功就替换显示并写缓存。
  */
 object ManualStore {
-    const val URL = "https://raw.githubusercontent.com/Taocrypt/MicMask/main/docs/manual.md"
+    const val URL = "https://raw.githubusercontent.com/hunterklewan/MicMask-Thai/main/docs/manual.th.md"
     private fun cache(ctx: Context) = File(ctx.filesDir, "manual.md")
     private fun cacheVer(ctx: Context) = File(ctx.filesDir, "manual.ver")
 

@@ -82,3 +82,27 @@ mobile-rvc 的解码器结构又移植自 RVC（mobile-rvc 的 THIRD_PARTY_NOTIC
 
 > liquid-glass — https://github.com/deepika-builds/liquid-glass
 > MIT License, Copyright (c) 2026 Deepika Rao
+
+## Thai translation fork
+
+This repository is an unofficial Thai translation of
+[Taocrypt/MicMask](https://github.com/Taocrypt/MicMask), based on upstream
+version 2.1.0 (commit `e1fdaba`) and distributed under GPL-3.0.
+
+Translation changes are limited to:
+
+- `app/src/main/assets/i18n/th.json`
+- Thai language support in `app/src/main/kotlin/com/taocrypt/micmask/I18n.kt`
+- the language selector in `app/src/main/kotlin/com/taocrypt/micmask/ui2/V2App.kt`
+- Thai Android strings in `app/src/main/res/values-th/strings.xml`
+- `README.md`, `docs/manual.th.md`, and the in-app manual build source
+
+The original Chinese source, license, and all upstream/third-party notices are
+kept in this repository. The name and icon were changed to distinguish this
+unofficial build from the official MicMask releases. No voice models are
+included. All voice models remain subject to their respective rights holders.
+
+โปรเจกต์นี้เป็นเวอร์ชันแปลไทยอย่างไม่เป็นทางการของ
+[Taocrypt/MicMask](https://github.com/Taocrypt/MicMask) โดยอ้างอิงต้นฉบับ
+เวอร์ชัน 2.1.0 (commit `e1fdaba`) และเผยแพร่ภายใต้ GPL-3.0
+ชื่อและไอคอนเปลี่ยนเพื่อแยกจากเวอร์ชันทางการ และไม่มีการแจกโมเดลเสียงใด ๆ

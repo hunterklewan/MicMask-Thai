@@ -1642,8 +1642,8 @@ private fun ThemePage(ui: UiPrefs) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         SmallTitle(tr("语言"))
         Card(Modifier.fillMaxWidth().padding(PagePad)) {
-            WindowDropdownPreference(items = listOf(tr("跟随系统"), "简体中文", "English"),
-                selectedIndex = com.taocrypt.micmask.I18n.lang.coerceIn(0, 2), title = tr("界面语言"),
+            WindowDropdownPreference(items = listOf(tr("跟随系统"), "简体中文", "English", "ไทย"),
+                selectedIndex = com.taocrypt.micmask.I18n.lang.coerceIn(0, 3), title = tr("界面语言"),
                 summary = tr("日志始终为中文"),
                 onSelectedIndexChange = { v ->
                     if (v != com.taocrypt.micmask.I18n.lang) {

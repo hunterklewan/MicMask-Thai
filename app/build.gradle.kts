@@ -137,7 +137,7 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-tooling")
 }
 
-// 使用教程：构建时把 docs/manual.md 复制成生成的 assets/manual.md（只有一份源文件，App 内置副本永远与仓库一致）
+// In-app manual: copy the Thai manual into generated assets/manual.md at build time.
 abstract class CopyManual : DefaultTask() {
     @get:InputFile abstract val src: RegularFileProperty
     @get:OutputDirectory abstract val outDir: DirectoryProperty
@@ -148,7 +148,7 @@ abstract class CopyManual : DefaultTask() {
     }
 }
 val copyManual = tasks.register<CopyManual>("copyManual") {
-    src.set(rootProject.layout.projectDirectory.file("docs/manual.md"))
+    src.set(rootProject.layout.projectDirectory.file("docs/manual.th.md"))
 }
 androidComponents {
     onVariants { v -> v.sources.assets?.addGeneratedSourceDirectory(copyManual, CopyManual::outDir) }
