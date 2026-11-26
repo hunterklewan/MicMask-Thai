@@ -137,6 +137,7 @@ Repo นี้ **ไม่มีโมเดลเสียงใด ๆ** ท�
 - TorchGate / noisereduce — แนวทางลดเสียงรบกวน (MIT)
 
 รายละเอียดใบอนุญาตของต้นฉบับและบุคคลที่สามทั้งหมดอยู่ใน [NOTICE.md](NOTICE.md) และ [LICENSE](LICENSE)
+รายละเอียดการแปลและรายการไฟล์ที่แก้อยู่ใน [docs/TRANSLATION.md](docs/TRANSLATION.md)
 
 ## ข้อจำกัดความรับผิด
 
